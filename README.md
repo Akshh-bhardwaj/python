@@ -1,13 +1,15 @@
-# 🐍 Advanced Python: Topics, Notes & Codes
+# 🐍 Python from Scratch to Advanced: Notes & Code
 
-Welcome to the **Advanced Python Learning Repository**! This repository has been upgraded from a basic collection of scripts to a comprehensive reference suite of advanced Python concepts, design patterns, testing strategies, concurrency paradigms, and internals.
+A complete Python learning repository — starting from **Python from Scratch** (zero prior experience needed) all the way through **Advanced Python** internals, concurrency, design patterns, databases, and networking.
+
+> **Start here:** Read the complete written guide **[Python from Scratch — Complete Written Notes](./Basic/notes.md)** (Chapters 0–14), then jump into **[Advanced Python Notes](./Advanced/notes.md)** when ready.
 
 ---
 
 ## 📂 Repository Structure
 
 The repository is organized into two primary tracks:
-- **`Basic/`**: Focuses on foundational Python principles, where each numbered module contains a `notes.md` file for syntax & theory and an executable `example.py` file, alongside standalone scripts (`hello.py`, `chatbot.py`, `turtle_test.py`) and a comprehensive [Basic Notes guide](./Basic/notes.md).
+- **`Basic/`**: Features the complete **[Python from Scratch written notes](./Basic/notes.md)** (Chapters 0–14: setup, variables, operators, strings, control flow, collections, functions, comprehensions, modules, file I/O/JSON/CSV, exceptions, OOP, `venv`, and projects), 5 runnable starter modules (`01`–`05`), and standalone scripts (`hello.py`, `chatbot.py`, `turtle_test.py`).
 - **`Advanced/`**: Focuses on advanced principles, where each topic contains a `notes.md` file for deep technical theory and an executable `example.py` file to demonstrate the concepts. A master [Advanced Notes guide](./Advanced/notes.md) acts as a centralized reference.
 
 ---
